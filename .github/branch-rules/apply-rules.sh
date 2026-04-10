@@ -24,10 +24,9 @@ gh api repos/$REPO/rulesets \
     {
       "type": "branch_name_pattern",
       "parameters": {
-        "name": "Only gitflow branches allowed",
         "negate": false,
         "operator": "regex",
-        "pattern": "^(main|develop|feature\\/UWP-[0-9]{5}|hotfix\\/UWP-[0-9]{5}|release\\/UWP-[0-9]{5})$"
+        "pattern": "^(main|develop|feature/UWP-[0-9]{5}|hotfix/UWP-[0-9]{5}|release/UWP-[0-9]{5})$"
       }
     }
   ]
